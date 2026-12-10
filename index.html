@@ -1,284 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title>saturnianmoons</title>
-    <link rel="icon" type="image/x-icon" href="img/satmoonicon.png">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <!--main body-->
-    <div id="container">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>saturnianmoons — Salem Arya Freya</title>
+        <link rel="icon" href="img/satmoonicon.png" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <a class="skip-link" href="#main-content">Skip to main content</a>
+
         <header>
-            <div class="logo">🪐 saturnianmoons</div>
-            <!--time tracker-->
-            <div class="header-status">
-                <span id="current-time">00:00:00 AM</span>
-            </div>
-            <!--kofi link-->
-            <div class="social" style="font-size: 13px;">
-                <a href="https://ko-fi.com/tulipsonsaturn">Ko-Fi.</a>
-            </div>
-        </header>
-        <!--banner box-->
-        <div class="banner-box">
-            <div class="banner-inner">
-                <div class="banner-title">salem arya freya</div>
-                <div class="banner-sub">web design · interactive media · game dev</div>
-            </div>
-        </div>
-        <!--website nav bar-->
-        <div class="banner-nav-wrap">
-            <nav class="main-nav">
-                <ul>
-                    <li><a href="index.html">home</a></li>
-                    <li><a href="about.html">about</a></li>
-
+            <nav aria-label="Primary navigation">
+                <a class="brand" href="index.html" aria-label="saturnianmoons home">
+                    <img class="icon" src="img/satmoonicon.png" alt="Saturnian moons icon" />
+                </a>
+                <ul class="nav-links">
+                    <li><a class="sub-heading active" href="index.html" aria-current="page">home</a></li>
                     <li class="has-dropdown">
-                        <a href="">websites ▾</a>
-                        <ul class="dropdown">
-                            <li><a href="sites/high-valyrian-glossary/index.html">High Valyrian Glossary</a></li>
-                            <li><a href="sites/in-site/index.html">interactive narrative</a></li>
-                            <li><a href="https://s-aryafreya.github.io/ary-react-portfolio/">react portfolio design (simple)</a></li>
+                        <a class="sub-heading" href="works.html" aria-haspopup="true" aria-expanded="false">works &#9662;</a>
+                        <ul class="dropdown" aria-label="Works categories">
+                            <li class="dropdown-group-label general">games</li>
+                            <li><a class="general" href="https://saturnianmoon.itch.io/hermit-cleanup">Hermit Clean-Up Game</a></li>
+                            <li><a class="general" href="https://saturnianmoon.itch.io/shape-blaster">Shape Blaster Game</a></li>
+                            <li><a class="general" href="https://s-aryafreya.github.io/quiz-app/">Retro Styled Space Quiz</a></li>
+
+                            <li class="dropdown-group-label general">websites</li>
+                            <li><a class="general" href="sites/high-valyrian-glossary/index.html">High Valyrian Glossary</a></li>
+                            <li><a class="general" href="sites/in-site/index.html">Interactive Narrative</a></li>
+                            <li><a class="general" href="https://s-aryafreya.github.io/ary-react-portfolio/">React Portfolio Design (Simple)</a></li>
+
+                            <li class="dropdown-group-label general">apps</li>
+                            <li><a class="general" href="https://s-aryafreya.github.io/expotodoapp/">Todo List App</a></li>
+                            <li><a class="general" href="https://s-aryafreya.github.io/exercise-app/">Exercise App</a></li>
+
+                            <li class="dropdown-group-label general">personal</li>
+                            <li><a class="general" href="https://s-aryafreya.github.io/saf-portfolio/">Portfolio Home</a></li>
                         </ul>
                     </li>
-
-                    <li class="has-dropdown">
-                        <a href="">applications ▾</a>
-                        <ul class="dropdown">
-                            <li><a href="https://s-aryafreya.github.io/expotodoapp/">todo list</a></li>
-                            <li><a href="https://s-aryafreya.github.io/exercise-app/">exercise app</a></li>
-                        </ul>
-                    </li>
-
-                    <li class="has-dropdown">
-                        <a href="">projects ▾</a>
-                        <ul class="dropdown">
-                            <li><a href="https://s-aryafreya.github.io/quiz-app/">retro styled space quiz</a></li>
-                            <li><a href="https://saturnianmoon.itch.io/hermit-cleanup">hermit clean-up game</a></li>
-                        </ul>
-                    </li>
+                    <li><a class="sub-heading" href="about.html">about</a></li>
+                    <li><a class="sub-heading" href="contact.html">contact</a></li>
                 </ul>
             </nav>
-        </div>
-        <div id="layout-grid">
-            <!--LEFT COLUMN-->
-            <aside class="sidebar-col">
-                <!--about window-->
-                <section class="window active" style="--w7-w-bg: #d0a0a3;">
-                    <div class="title-bar">
-                        <div class="title-bar-text">c:/intro</div>
-                        <div class="title-bar-controls">
-                            <button aria-label="Minimize"></button>
-                            <button aria-label="Maximize"></button>
-                            <button aria-label="Close"></button>
-                        </div>
-                    </div>
-                    <div class="window-body" style="text-align: center; padding: 15px;">
-                         <b>Salem</b> <i>she/her</i>
-                            <br>
-                        BA in Digital Media: Web and Interactive Media Senior @ UCF ⚔️
-                            <br>
-                        <div class="line-sep"></div>
-                        Sport Club Council President @ UCF ⚔️ 
-                        <div class="line-sep"></div>
-                        <div class="inner-text">
-                            <p class="rainbow-text"><b>👤 status:</b> taking a brief break before summer term</p>
-                        </div>
-                    </div>
-                </section>
-                <!--link/contact window-->
-                <div class="window active" style="--w7-w-bg: #d0a0a3;">
-                    <div class="title-bar">
-                        <div class="title-bar-text">c:/social-links</div>
-                        <div class="title-bar-controls">
-                            <button aria-label="Minimize"></button>
-                            <button aria-label="Maximize"></button>
-                            <button aria-label="Close"></button>
-                        </div>
-                    </div>
-                    <div class="window-body" style="text-align: center;">
-                        <h3 style="font-family: inherit;">Social Links</h3>
-                            <ul class="social-grid">
-                                <li><a href="https://www.linkedin.com/in/saryafreya/">LinkedIn</a></li>
-                                <li><a href="https://github.com/s-aryafreya">GitHub</a></li>
-                                <li><a href="https://tulipsofsaturn.itch.io/">itch.io</a></li>
-                                <li><a href="https://www.youtube.com/@tulipsonsaturn">YouTube</a></li>
-                            </ul>
-                        <!--contact form-->
-                        <b style="font-family: inherit; font-size: 14px;">Contact Me</b>
-                            <form class="contact-form" action="https://formspree.io/f/YOUR_ID" method="POST">
-                                <div class="field-row-stacked">
-                                    <label for="name">Name</label>
-                                    <input id="name" name="name" type="text" placeholder="your name..." required>
-                                </div>
-                                <div class="field-row-stacked">
-                                    <label for="email">Email</label>
-                                    <input id="email" name="_replyto" type="email" placeholder="your@email.com" required>
-                                </div>
-                                <div class="field-row-stacked">
-                                    <label for="message">Message</label>
-                                    <textarea id="message" name="message" rows="4" placeholder="type here..." required></textarea>
-                                </div>
-                                <div class="field-row" style="justify-content: flex-end; margin-top: 10px;">
-                                    <button type="submit">Send</button>
-                                </div>
-                            </form>
-                    </div>
-                </div>
-                <!--buttons window-->
-                <div class="window active" style="--w7-w-bg: #d0a0a3;">
-                    <div class="title-bar">
-                        <div class="title-bar-text">c:/buttons</div>
-                        <div class="title-bar-controls">
-                            <button aria-label="Minimize"></button>
-                            <button aria-label="Maximize"></button>
-                            <button aria-label="Close"></button>
-                        </div>
-                    </div>
-                    <div class="window-body" style="text-align: center; padding: 10px;">
-                        <a href="https://s-aryafreya.github.io/saf-portfolio/"><img src="img/smbutton.png" style="margin-bottom: 8px;"></a><br>
-                    </div>
-                </div>
-            </aside>
+        </header>
 
-            <!--RIGHT COLUMN-->
-            <!--welcome window-->
-            <main class="content-col">
-                <div class="window active" style="--w7-w-bg: #d0a0a3; width: 100%;">
-                    <div class="title-bar">
-                        <div class="title-bar-text">c:/welcome.txt</div>
-                        <div class="title-bar-controls">
-                            <button aria-label="Minimize"></button>
-                            <button aria-label="Maximize"></button>
-                            <button aria-label="Close"></button>
-                        </div>
+        <main id="main-content">
+            <section class="sec1" aria-label="Introduction">
+                <div class="gridcont">
+                    <div class="hero-copy">
+                        <h1 class="title">Hi I'm Salem</h1>
+                        <p class="general">I specialize in UI/UX, Front-End Design &amp; Development, with a strong coding skillset. Leadership, detail-oriented, and creativity are my key traits when it comes to digital media, interactive design, and indie game development.</p>
                     </div>
-                    
-                    <div class="window-body has-space">
-                        <div class="inner-text" style="padding: 15px;">
-                            <h2 style="margin-top: 0; font-family: inherit;">welcome to my portfolio!</h2>
-                            <p>my name is salem, i'm currently a <b>senior</b> at UCF studying a bachelors in <b>Digital Media: Web & Interactive Media</b>. hope you enjoy my portfolio and my projects.</p>                            
-                            <hr> 
-                            <!--project gallery-->
-                            <h2>Some of my works</h2>
-                            <div class="scroll-container">
-                                <img src="img/insitepic.png" alt="interactive narrative site">
-                                <img src="img/ex1.png" alt="exercise app">
-                                <img src="img/q1.png" alt="retro quiz">
-                                <img src="img/td1.png" alt="todo app">
-                                <img src="img/rp1.png" alt="react portfolio">
-                            </div>
-                        </div>
-                        <!--kofi widget button-->
-                        <div style="padding: 15px; border-top: 1px solid rgba(163, 2, 98, 0.2); text-align: center;">
-                            <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script>
-                            <script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#d161a2', 'Q5Q81SN1A9');kofiwidget2.draw();</script>
-                        </div>
+                    <div class="hero-media">
+                        <img class="pfp" src="img/saflogo.png" alt="SAF monogram logo for Salem Arya Freya" />
                     </div>
                 </div>
-                <!--log updates window-->
-                <div class="window active" style="--w7-w-bg: #d0a0a3; width: 100%; margin-top: 20px;">
-                    <div class="title-bar">
-                        <div class="title-bar-text">a:/logs/updates.exe</div>
-                        <div class="title-bar-controls">
-                            <button aria-label="Minimize"></button>
-                            <button aria-label="Maximize"></button>
-                            <button aria-label="Close"></button>
-                        </div>
-                    </div>
-                    <div class="window-body">
-                        <div class="blog-scroll-area" id="blog-container">
-                            <!--blog entries section-->
-                            
-                            <!--update 5-->
-                            <div class="blog-entry">
-                                <div class="blog-meta">
-                                    <span class="blog-date">2026-06-17</span>
-                                    <span class="blog-tag">#playnow</span>
-                                </div>
-                                <p>i released my first published game! as well as competed in my first every game jam! Please go play the game on itch.io!</p>
-                                <iframe frameborder="0" src="https://itch.io/embed/4686909?bg_color=5ab9a2&amp;fg_color=eeeeee&amp;link_color=f7738e&amp;border_color=363636" width="552" height="167"><a href="https://saturnianmoon.itch.io/hermit-cleanup">Hermit Clean-Up by saturnianmoons</a></iframe>
-                            </div>
-                            
-                            <div class="line-sep" style="width: 100%; opacity: 0.5; margin: 10px 0;"></div>
-                            
-                            <!--update 5-->
-                            <div class="blog-entry">
-                                <div class="blog-meta">
-                                    <span class="blog-date">2026-05-31</span>
-                                    <span class="blog-tag">#comingsoon</span>
-                                </div>
-                                <p>im only a couple steps away from releasing my first published game! it is one of those plane vertical shmups that people used to love. feel free to take a sneak peak</p>
-                                <iframe frameborder="0" src="https://itch.io/embed/4609282?bg_color=171717&amp;fg_color=ffffff&amp;link_color=fa8ed6" width="552" height="167"><a href="https://saturnianmoon.itch.io/shape-blaster">Shape Blaster by saturnianmoons</a></iframe>
-                            </div>
-                            
-                            <div class="line-sep" style="width: 100%; opacity: 0.5; margin: 10px 0;"></div>
-                            <!--update 4-->
-                            <div class="blog-entry">
-                                <div class="blog-meta">
-                                    <span class="blog-date">2026-05-01</span>
-                                    <span class="blog-tag">#updated</span>
-                                </div>
-                                <p>finally posted my website through GitHub instead of having it hosted elsewhere, felt that was better, and just finished my junior year in college, and am finishing adding prjects I have done or collaborated in throughout my tenure at UCF. check out my first project i did at UCF my <a href="sites/in-site/index.html">interactive narrative</a></p>
-                            </div>
-                            
-                            <div class="line-sep" style="width: 100%; opacity: 0.5; margin: 10px 0;"></div>
-                            <!--update 3-->
-                            <div class="blog-entry">
-                                <div class="blog-meta">
-                                    <span class="blog-date">2026-03-24</span>
-                                    <span class="blog-tag">#pushed</span>
-                                </div>
-                                <p>pushed my most recent build update to my site v0.7.8, im so proud of her and how shes coming along 🤲🏼</p>
-                            </div>
-                            
-                            <div class="line-sep" style="width: 100%; opacity: 0.5; margin: 10px 0;"></div>
-                            <!--update 2-->
-                            <div class="blog-entry">
-                                <div class="blog-meta">
-                                    <span class="blog-date">2026-01-11</span>
-                                    <span class="blog-tag">#building</span>
-                                </div>
-                                <p>updated my portfolio site to its basic structure v0.1.5 not a huge fan but still building 🔨</p>
-                            </div>
-                            
-                            <div class="line-sep" style="width: 100%; opacity: 0.5; margin: 10px 0;"></div>
-                            <!--update 1-->
-                            <div class="blog-entry">
-                                <div class="blog-meta">
-                                    <span class="blog-date">2026-01-10</span>
-                                    <span class="blog-tag">#newportfolio</span>
-                                </div>
-                                <p>created the very first neko web site v0.1.0, going to gradually update when i have the time between classes 😅</p>
-                            </div>
+            </section>
 
-                        </div>
-                        <!--status bar-->
-                        <div class="status-bar" style="margin: 0; border-top: 1px solid #f8bbd0;">
-                            <p class="status-bar-field" id="post-count">loading posts...</p>
-                            <p class="status-bar-field">system: active</p>
-                            <p class="status-bar-field">saturnianmoons</p>
-                        </div>
+            <section class="sec2" aria-label="Featured works">
+                <div class="section-inner">
+                    <h2 class="sub-heading section-heading">Some of My Works</h2>
+
+                    <div class="featured-works-grid general">
+                        <article class="work-card work-card--games">
+                            <div class="work-card-content">
+                                <h3 class="sub-heading">Games</h3>
+                                <p class="work-card-title"><a href="https://saturnianmoon.itch.io/hermit-cleanup">Hermit Clean-Up Game</a></p>
+                                <p class="work-card-summary">A cozy coastal cleanup game created for my first game jam on itch.io.</p>
+                            </div>
+                            <img src="img/hcu.png" alt="Screenshot of Hermit Clean-Up coastal cleanup game" />
+                        </article>
+
+                        <article class="work-card work-card--websites">
+                            <div class="work-card-content">
+                                <h3 class="sub-heading">Websites</h3>
+                                <p class="work-card-title"><a href="sites/high-valyrian-glossary/index.html">High Valyrian Glossary</a></p>
+                                <p class="work-card-summary">A site I built to help teach the fantasy language High Valyrian.</p>
+                            </div>
+                            <img src="img/hvg.png" alt="Screenshot of the High Valyrian Glossary website" />
+                        </article>
+
+                        <article class="work-card work-card--apps">
+                            <div class="work-card-content">
+                                <h3 class="sub-heading">Apps</h3>
+                                <p class="work-card-title"><a href="https://s-aryafreya.github.io/expotodoapp/">Todo List App</a></p>
+                                <p class="work-card-summary">A clean task-tracking app designed to organize daily goals and priorities.</p>
+                            </div>
+                            <img src="img/td1.png" alt="Screenshot of the to-do list web application" />
+                        </article>
+
+                        <article class="work-card work-card--personal">
+                            <div class="work-card-content">
+                                <h3 class="sub-heading">Personal</h3>
+                                <p class="work-card-title"><a href="https://s-aryafreya.github.io/ary-react-portfolio/">React Portfolio Design (Simple)</a></p>
+                                <p class="work-card-summary">An earlier component-based portfolio prototype exploring React layout structure.</p>
+                            </div>
+                            <img src="img/rp1.png" alt="Screenshot of the simple React portfolio project" />
+                        </article>
                     </div>
                 </div>
-            </main>
-        </div>
-        <!--site footer-->
-        <footer class="site-footer">
-            <div class="version-info">
-                <span>build: v1.1</span>
-                <span class="separator">|</span>
-                <span>last_updated: 2026-05-01</span>
-            </div>
-            <div class="copyright">
-                &copy; 2026 saturnianmoons. all rights reserved.
+            </section>
+        </main>
+
+        <footer>
+            <p class="general">Salem Arya Freya &bull; saturnianmoons &bull; &copy; 2026</p>
+            <div>
+                <h2 class="sub-heading footer-heading">Social &amp; Support Links</h2>
+                <ul class="social-links general">
+                    <li><a href="https://www.linkedin.com/in/saryafreya/">LinkedIn</a></li>
+                    <li><a href="https://github.com/s-aryafreya">GitHub</a></li>
+                    <li><a href="https://tulipsonsaturn.itch.io/">itch.io</a></li>
+                    <li><a href="https://www.youtube.com/@tulipsonsaturn">YouTube</a></li>
+                    <li><a href="https://ko-fi.com/tulipsonsaturn">Ko-Fi</a></li>
+                    <li><a href="https://www.tiktok.com/@saturnianmoons">TikTok</a></li>
+                </ul>
             </div>
         </footer>
-    </div>
-    <!--javascript connection-->
-    <script src="script.js"></script>
-</body>
+    </body>
 </html>

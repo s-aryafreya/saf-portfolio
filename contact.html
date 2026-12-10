@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Contact — saturnianmoons</title>
+        <link rel="icon" href="img/satmoonicon.png" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <a class="skip-link" href="#main-content">Skip to main content</a>
+
+        <header>
+            <nav aria-label="Primary navigation">
+                <a class="brand" href="index.html" aria-label="saturnianmoons home">
+                    <img class="icon" src="img/satmoonicon.png" alt="Saturnian moons icon" />
+                </a>
+                <ul class="nav-links">
+                    <li><a class="sub-heading" href="index.html">home</a></li>
+                    <li class="has-dropdown">
+                        <a class="sub-heading" href="works.html" aria-haspopup="true" aria-expanded="false">works &#9662;</a>
+                        <ul class="dropdown" aria-label="Works categories">
+                            <li class="dropdown-group-label general">games</li>
+                            <li><a class="general" href="https://saturnianmoon.itch.io/hermit-cleanup">Hermit Clean-Up Game</a></li>
+                            <li><a class="general" href="https://saturnianmoon.itch.io/shape-blaster">Shape Blaster Game</a></li>
+                            <li><a class="general" href="https://s-aryafreya.github.io/quiz-app/">Retro Styled Space Quiz</a></li>
+
+                            <li class="dropdown-group-label general">websites</li>
+                            <li><a class="general" href="sites/high-valyrian-glossary/index.html">High Valyrian Glossary</a></li>
+                            <li><a class="general" href="sites/in-site/index.html">Interactive Narrative</a></li>
+                            <li><a class="general" href="https://s-aryafreya.github.io/ary-react-portfolio/">React Portfolio Design (Simple)</a></li>
+
+                            <li class="dropdown-group-label general">apps</li>
+                            <li><a class="general" href="https://s-aryafreya.github.io/expotodoapp/">Todo List App</a></li>
+                            <li><a class="general" href="https://s-aryafreya.github.io/exercise-app/">Exercise App</a></li>
+
+                            <li class="dropdown-group-label general">personal</li>
+                            <li><a class="general" href="https://s-aryafreya.github.io/saf-portfolio/">Portfolio Home</a></li>
+                        </ul>
+                    </li>
+                    <li><a class="sub-heading" href="about.html">about</a></li>
+                    <li><a class="sub-heading active" href="contact.html" aria-current="page">contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="main-content">
+            <!-- Section 1: Social & Support Links -->
+            <section class="sec2 contact-socials-sec" aria-label="Social and support links">
+                <div class="section-inner centered-section">
+                    <h1 class="title contact-title">Connect With Me</h1>
+                    <p class="general section-intro">Find my projects, code, videos, and support pages across these platforms:</p>
+
+                    <ul class="contact-socials-grid general">
+                        <li><a class="social-pill" href="https://www.linkedin.com/in/saryafreya/">LinkedIn</a></li>
+                        <li><a class="social-pill" href="https://github.com/s-aryafreya">GitHub</a></li>
+                        <li><a class="social-pill" href="https://tulipsonsaturn.itch.io/">itch.io</a></li>
+                        <li><a class="social-pill" href="https://www.youtube.com/@tulipsonsaturn">YouTube</a></li>
+                        <li><a class="social-pill" href="https://ko-fi.com/tulipsonsaturn">Ko-Fi</a></li>
+                        <li><a class="social-pill" href="https://www.tiktok.com/@saturnianmoons">TikTok</a></li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Section 2: Centered Contact Form -->
+            <section class="sec1 contact-form-sec" aria-label="Send a message">
+                <div class="section-inner centered-section">
+                    <h2 class="sub-heading section-heading">Send Me a Message</h2>
+
+                    <form
+                        id="contact-form"
+                        class="contact-box general"
+                        action="https://formspree.io/f/mdezaddg"
+                        method="POST"
+                    >
+                        <label for="contact-name">Name</label>
+                        <input id="contact-name" name="name" type="text" placeholder="your name..." required />
+
+                        <label for="contact-email">Email</label>
+                        <input id="contact-email" name="email" type="email" placeholder="your@email.com" required />
+
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" name="message" rows="5" placeholder="type here..." required></textarea>
+
+                        <button type="submit" class="submit-btn">Send</button>
+
+                        <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p class="general">Salem Arya Freya &bull; saturnianmoons &bull; &copy; 2026</p>
+            <div>
+                <h2 class="sub-heading footer-heading">Social &amp; Support Links</h2>
+                <ul class="social-links general">
+                    <li><a href="https://www.linkedin.com/in/saryafreya/">LinkedIn</a></li>
+                    <li><a href="https://github.com/s-aryafreya">GitHub</a></li>
+                    <li><a href="https://tulipsonsaturn.itch.io/">itch.io</a></li>
+                    <li><a href="https://www.youtube.com/@tulipsonsaturn">YouTube</a></li>
+                    <li><a href="https://ko-fi.com/tulipsonsaturn">Ko-Fi</a></li>
+                    <li><a href="https://www.tiktok.com/@saturnianmoons">TikTok</a></li>
+                </ul>
+            </div>
+        </footer>
+
+        <script>
+            const contactForm = document.getElementById('contact-form');
+            const formStatus = document.getElementById('form-status');
+            const submitBtn = contactForm.querySelector('.submit-btn');
+
+            contactForm.addEventListener('submit', async function (event) {
+                event.preventDefault();
+
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Sending...';
+                formStatus.hidden = true;
+
+                const formData = new FormData(contactForm);
+
+                try {
+                    const response = await fetch(contactForm.action, {
+                        method: 'POST',
+                        body: formData,
+                        headers: {
+                            'Accept': 'application/json'
+                        }
+                    });
+
+                    if (response.ok) {
+                        formStatus.innerHTML = '<strong>Sent!</strong> Your message has been delivered to <strong>Salem, she will respond soon! Thank You!</strong>.';
+                        formStatus.hidden = false;
+                        contactForm.reset();
+                    } else {
+                        const data = await response.json().catch(() => ({}));
+                        const errorMsg = data.errors
+                            ? data.errors.map(err => err.message).join(', ')
+                            : 'Something went wrong sending your message.';
+                        formStatus.innerHTML = `<strong>Not sent:</strong> ${errorMsg} You can also email <a href="mailto:s.aryafreya@gmail.com">s.aryafreya@gmail.com</a> directly.`;
+                        formStatus.hidden = false;
+                    }
+                } catch (error) {
+                    formStatus.innerHTML = '<strong>Network error:</strong> Please try again or email <a href="mailto:s.aryafreya@gmail.com">s.aryafreya@gmail.com</a> directly.';
+                    formStatus.hidden = false;
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Send';
+                }
+            });
+        </script>
+    </body>
+</html>
