@@ -60,8 +60,8 @@ iframe:focus-visible,
 [tabindex]:focus-visible {
   outline: 3px solid #1B2021;
   outline-offset: 2px;
-  box-shadow: 0 0 0 5px #E3DC95;
-  border-radius: 4px;
+  box-shadow: 0 0 0 5px #816C61;
+  border-radius: 6px;
 }
 
 .title {
@@ -69,8 +69,8 @@ iframe:focus-visible,
   font-family: 'Gincu', sans-serif;
   font-size: 80px;
   line-height: 1.05;
-  color: #9D5C63;
-  text-shadow: -2px 4px 3px #1B2021;
+  color: #7A3E48;
+  text-shadow: 2px 3px 0px #FFF8F2, -1px 2px 2px rgba(27, 32, 33, 0.25);
 }
 
 .contact-title {
@@ -140,9 +140,10 @@ nav {
   color: #1B2021;
 }
 
+/* Active nav pill: high-contrast cream text on deep rose */
 .nav-links > li > a.active {
-  background-color: #9D5C63;
-  color: #F7EFE2;
+  background-color: #7A3E48;
+  color: #FFF8F2;
 }
 
 .dropdown {
@@ -227,6 +228,7 @@ nav {
   align-items: center;
 }
 
+/* Hero card: rich berry-rose with bright cream & soft vanilla text */
 .hero-copy {
   display: flex;
   flex-direction: column;
@@ -234,16 +236,18 @@ nav {
   align-items: flex-start;
   padding: 28px;
   border-radius: 16px;
-  background-color: #9D5C63;
-  box-shadow: 6px 6px 15px #1B2021;
+  background-color: #7A3E48;
+  border: 2px solid #1B2021;
+  box-shadow: 6px 6px 0px #1B2021;
 }
 
 .hero-copy .title {
-  color: #FFD1DC;
+  color: #FFF8F2;
+  text-shadow: 2px 3px 0px #1B2021;
 }
 
 .hero-copy .general {
-  color: #F7EFE2;
+  color: #FFF8F2;
 }
 
 .hero-media {
@@ -334,38 +338,38 @@ nav {
   border-radius: 8px;
 }
 
-/* 1. Games: Vanilla Custard */
+/* 1. Games: Vanilla Custard (#E3DC95) + Carbon (#1B2021) */
 .work-card--games {
   background-color: #E3DC95;
   color: #1B2021;
-  box-shadow: 4px 4px 0px #9D5C63;
+  box-shadow: 4px 4px 0px #7A3E48;
 }
 
-/* 2. Websites: Petal Frost */
+/* 2. Websites: Petal Frost (#FFD1DC) + Carbon (#1B2021) */
 .work-card--websites {
   background-color: #FFD1DC;
   color: #1B2021;
   box-shadow: 4px 4px 0px #816C61;
 }
 
-/* 3. Apps: Warm Parchment */
+/* 3. Apps: Warm Parchment (#F7EFE2) + Carbon (#1B2021) */
 .work-card--apps {
   background-color: #F7EFE2;
   color: #1B2021;
-  box-shadow: 4px 4px 0px #FFD1DC;
+  box-shadow: 4px 4px 0px #816C61;
 }
 
-/* 4. Personal: Smoky Rose (high-contrast light text) */
+/* 4. Personal: Deep Berry-Rose (#7A3E48) + Bright Cream (#FFF8F2) */
 .work-card--personal {
-  background-color: #9D5C63;
-  color: #F7EFE2;
+  background-color: #7A3E48;
+  color: #FFF8F2;
   box-shadow: 4px 4px 0px #1B2021;
 }
 
 .work-card--personal h3,
 .work-card--personal p,
 .work-card--personal a {
-  color: #F7EFE2;
+  color: #FFF8F2;
 }
 
 /* Contact Page Layout */
