@@ -340,8 +340,8 @@ nav {
 
 /* 1. Games: Vanilla Custard (#E3DC95) + Carbon (#1B2021) */
 .work-card--games {
-  background-color: #E3DC95;
-  color: #1B2021;
+  background-color: #7A3E48;
+  color: #FFF8F2;
   box-shadow: 4px 4px 0px #7A3E48;
 }
 
@@ -361,14 +361,14 @@ nav {
 
 /* 4. Personal: Deep Berry-Rose (#7A3E48) + Bright Cream (#FFF8F2) */
 .work-card--personal {
-  background-color: #7A3E48;
-  color: #FFF8F2;
+  background-color: #E3DC95;
+  color: #1B2021;
   box-shadow: 4px 4px 0px #1B2021;
 }
 
-.work-card--personal h3,
-.work-card--personal p,
-.work-card--personal a {
+.work-card--games h3,
+.work-card--games p,
+.work-card--games a {
   color: #FFF8F2;
 }
 
